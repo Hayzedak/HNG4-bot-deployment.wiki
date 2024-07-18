@@ -15,7 +15,7 @@ The GitHub Bot is designed to interact with Pull Requests, providing real-time d
 - Links to deployed environments.
 - Clean-up of resources on PR closure.
 
-### Section
+### Sections
 
 To get started in setting up, follow the guide in each sections below 
 
