@@ -15,9 +15,9 @@ The GitHub Bot is designed to interact with Pull Requests, providing real-time d
 - Links to deployed environments.
 - Clean-up of resources on PR closure.
 
-### Setup
+### Section
 
-To get started, follow the guide in each Sections below 
+To get started in setting up, follow the guide in each sections below 
 
 1. [Develop a GitHub bot that interacts with Pull requests](Develop-Github-Bot)
 2. [Automatically comment on pull requests with deployment status](Auto-Comment-Pr)
@@ -26,9 +26,7 @@ To get started, follow the guide in each Sections below
 
 ### Additional Resources you can look into to get more insights:
 
-https://medium.com/marionete/creating-a-github-bot-to-automatically-verify-snapshot-usage-in-a-pull-request-f52429655a33
 
-https://medium.com/@gilharomri/github-app-bot-with-python-ea38811d7b14
 
 
 
