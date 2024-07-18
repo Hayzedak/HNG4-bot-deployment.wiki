@@ -17,7 +17,7 @@ The GitHub Bot is designed to interact with Pull Requests, providing real-time d
 
 ### Setup
 
-To get started, follow the guide in each ## Sections below 
+To get started, follow the guide in each Sections below 
 
 1. [Develop a GitHub bot that interacts with Pull requests](develop-github-bot)
 2. [Automatically comment on pull requests with deployment status](auto-comment-pr)
