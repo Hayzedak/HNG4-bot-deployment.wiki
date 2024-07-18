@@ -19,9 +19,9 @@ The GitHub Bot is designed to interact with Pull Requests, providing real-time d
 
 To get started, follow the guide in each Sections below 
 
-1. [Develop a GitHub bot that interacts with Pull requests](develop-github-bot)
-2. [Automatically comment on pull requests with deployment status](auto-comment-pr)
-3. [Ensure the bot cleans up containers and resources associated with closed pull requests](cleanup-resources)
+1. [Develop a GitHub bot that interacts with Pull requests](Develop-Github-Bot)
+2. [Automatically comment on pull requests with deployment status](Auto-Comment-Pr)
+3. [Ensure the bot cleans up containers and resources associated with closed pull requests](Cleanup-Resources)
 
 
 ### Additional Resources you can look into to get more information:
