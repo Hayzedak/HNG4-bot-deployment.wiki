@@ -24,7 +24,7 @@ To get started, follow the guide in each Sections below
 3. [Ensure the bot cleans up containers and resources associated with closed pull requests](Cleanup-Resources)
 
 
-### Additional Resources you can look into to get more information:
+### Additional Resources you can look into to get more insights:
 
 https://medium.com/marionete/creating-a-github-bot-to-automatically-verify-snapshot-usage-in-a-pull-request-f52429655a33
 
