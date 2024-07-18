@@ -1,0 +1,20 @@
+# Develop a GitHub bot that interacts with Pull requests
+
+## Step 1: Setting up Probot
+
+1. Install Probot globally: `npm install -g probot`
+2. Create a new Probot app: `probot new my-app`
+3. Navigate to your app directory: `cd my-app`
+4. Install dependencies: `npm install`
+
+## Step 2: Creating a Probot App
+
+1. Create a new GitHub App on the GitHub website.
+2. Set the Webhook URL to your app's URL.
+3. Set permissions and subscribe to `pull_request` events.
+
+## Step 3: Configuring Event Handlers
+
+1. Open `index.js` in your app directory.
+2. Add handlers for `pull_request.opened` and `pull_request.synchronize` events.
+3. Add code to handle these events.
