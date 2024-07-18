@@ -24,7 +24,7 @@ To get started in setting up, follow the guide in each sections below
 3. [Ensure the bot cleans up containers and resources associated with closed pull requests](Cleanup-Resources)
 
 
-### Additional Resources you can look into to get more insights:
+### Looking to get learn more, check out [Resources](Resources) for more related information.
 
 
 
