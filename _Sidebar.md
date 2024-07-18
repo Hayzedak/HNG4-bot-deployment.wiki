@@ -7,6 +7,7 @@
   - [Automatically comment on pull requests with deployment status](Auto-Comment-Pr)
   - [Ensure the bot cleans up containers and resources associated with closed pull requests](Cleanup-Resources)
 - [Troubleshooting](Troubleshooting)
-- [Resources](resources.md)
+- [Resources](Resources)
+- [Contributing](Contributing)
 
 
