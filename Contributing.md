@@ -1,0 +1,2 @@
+# We are open to contributions from wonderful techies like you.
+We welcome contributions to the GitHub Bot project! Whether you're fixing bugs, adding new features, improving documentation, or suggesting new ideas, your help is appreciated. Please refer to the setup in the [Home](Home).
