@@ -9,5 +9,5 @@
 - [Troubleshooting](Troubleshooting)
 - [Resources](Resources)
 - [Contributing](Contributing)
-
+- [Conclusion](Conclusion)
 
