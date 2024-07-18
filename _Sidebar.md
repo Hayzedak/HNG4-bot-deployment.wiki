@@ -1,8 +1,12 @@
-#This page is going to contain the table of content 
+# Table of Contents
 
-Table of content 
-1. 
-2.
-3.
-4.
+- [Home](Home)
+  - [Introduction](home#introduction)
+- [Sections](home#sections)
+  - [Develop a GitHub bot that interacts with Pull requests](Develop-Github-Bot)
+  - [Automatically comment on pull requests with deployment status](Auto-Comment-Pr)
+  - [Ensure the bot cleans up containers and resources associated with closed pull requests](Cleanup-Resources)
+- [Troubleshooting](Troubleshooting)
+- [Resources](resources.md)
+
 
