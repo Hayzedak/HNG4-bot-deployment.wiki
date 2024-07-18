@@ -1,3 +1,3 @@
-Welcome to the interns-bot-4-docker-deployment wiki!
+# This page is going to contain the a description of the entire bot and what it does. Furthermore 
 
 
