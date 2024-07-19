@@ -1,13 +1,21 @@
 # Develop a GitHub bot that interacts with Pull requests
-When someone makes a pull request, the bot can automatically leave comments, provide updates, and perform tasks like deploying the changes for testing. This makes it easier to review and manage changes to the code.
+When a contributor makes a pull request to a repository, the bot can automatically leave comments, provide updates, and perform tasks like deploying the changes for testing. This makes it easier to review and manage changes to the code.
 
 ## Step 1: Setting up Probot
-
-1. Install Probot globally: `npm install -g probot`
-2. Create a new Probot app: `probot new my-app`
-3. Navigate to your app directory: `cd my-app`
-4. Install dependencies: `npm install`
-
+The folowig commands can be used in setting up a probot
+```
+Install Probot globally: `npm install -g probot`
+```
+```
+ Create a new Probot app: `probot new my-app`
+```
+```
+Navigate to your app directory: `cd my-app`
+```
+## 2. Install dependencies: 
+```
+npm install probot dotenv @octokit/rest express
+```
 ## Step 2: Creating a Probot App
 
 1. Create a new GitHub App on the GitHub website.
