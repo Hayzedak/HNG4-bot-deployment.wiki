@@ -1,4 +1,5 @@
 # Develop a GitHub bot that interacts with Pull requests
+When someone makes a pull request, the bot can automatically leave comments, provide updates, and perform tasks like deploying the changes for testing. This makes it easier to review and manage changes to the code.
 
 ## Step 1: Setting up Probot
 
