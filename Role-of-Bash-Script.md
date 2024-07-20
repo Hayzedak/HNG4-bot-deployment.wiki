@@ -1,1 +1,1 @@
-# Role of Bash Script
+#Bot Utilizing Bash Script to deploy Applications
