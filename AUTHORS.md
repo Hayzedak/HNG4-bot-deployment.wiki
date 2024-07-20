@@ -3,10 +3,17 @@
 ## BOT CREATION TEAM
 
 
+
+
 ## BASH SCRIPT TEAM
+1. https://github.com/Zenitugo
+2. https://github.com/oviawe007
+3. https://github.com/sipsdaoracle
+4. https://github.com/dominic-source
 
 
 ## SERVER LOGS TEAM
+1 https://github.com/dominic-source
 
 
 ## DOCUMENTATION TEAM
