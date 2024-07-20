@@ -6,7 +6,7 @@
   - [Develop a GitHub bot that interacts with Pull requests](Develop-Github-Bot)
   - [Automatically comment on pull requests with deployment status](Auto-Comment-Pr)
   - [Ensure the bot cleans up containers and resources associated with closed pull requests](Cleanup-Resources)
-- [Role of Bash Script](Bot utilizing Bash Script to deploy applications)
+- [Bot utilizing Bash Script to deploy applications](Role of Bash Script)
   
 - [Troubleshooting](Troubleshooting)
 - [Resources](Resources)
