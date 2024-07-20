@@ -26,6 +26,7 @@ To get started in setting up, follow the guide in each sections below
 3. [Ensure the bot cleans up containers and resources associated with closed pull requests](Cleanup-Resources)
 4. [Bot utilizing Bash Script to deploy applications](Role-of-Bash-Script)
 5. [Log Application Creation](Log-Application-Creation)
+6. [Best Practices for Maintaining the System](Best-Practices-for-Maintaining-the-System)
 
 
 ### Looking to get to learn more, check out [Resources](Resources) for more related information.
