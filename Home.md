@@ -27,6 +27,8 @@ To get started in setting up, follow the guide in each sections below
 
 ### Looking to get to learn more, check out [Resources](Resources) for more related information.
 
+### Connect with our esteemed [AUTHORS](AUTHORS) 
+
 
 
 
