@@ -25,5 +25,5 @@ npm install probot dotenv @octokit/rest express
 ## Step 3: Configuring Event Handlers
 
 1. Open `index.js` in your app directory.
-2. Add handlers for `pull_request.opened` and `pull_request.synchronize` events.
+2. Add handlers for `pull_request.opened`, `pull_request.synchronize` and pull_request.closed events.
 3. Add code to handle these events.
