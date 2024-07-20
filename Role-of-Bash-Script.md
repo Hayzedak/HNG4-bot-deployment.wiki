@@ -5,14 +5,7 @@ The bot makes use of two different bash script to automate the deployment of app
 
 ## Deployment Script
 The functionality of this script is to:
-* SSH into the server
-```
-sshpass -p $SERVER_PASSWORD ssh -o StrictHostKeyChecking=no $SERVER_USER@$SERVER_IP << EOF
 
-    // include your code to create docker images and containers here
-
-EOF
-```
 * Install git if it is not installed.
 ```
 install_git() {
@@ -27,6 +20,7 @@ install_git() {
 }
 
 ```
+
 * Install Docker if it is not installed.
 ```
 install_docker() {
@@ -46,9 +40,27 @@ install_docker() {
 }
 ```
 
-* Cloning the repository into the server.
-* Creating logs to show every stage of the deployment process.
-* providing a link to the deployed application.
+* Function to find available ports. This is because different pull request can happen simultaneously and we don't want a conflict to occur.
+```
+find_available_port() {
+     // include code to find available port
+}
+```
+* SSH into the server
+```
+sshpass -p $SERVER_PASSWORD ssh -o StrictHostKeyChecking=no $SERVER_USER@$SERVER_IP << EOF
+
+      // call the function to install git
+     // call the function to install docker
+    // include code to clone the repository
+    // include code to checkout to the branch which is making the pull request
+    // include code to build docker images
+    // include code to create docker containers.
+    // include code to retrieve available port
+    // include code to get the deployment link 
+    
+EOF
+```
 
 ## Cleanup Script
 The functionality is to cleanup the resources introduced into the server during deployment.
