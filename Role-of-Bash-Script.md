@@ -10,6 +10,7 @@ The functionality of this script is to:
 * Cloning the repository into the server.
 * Using a function to create Docker images and container.
 * Creating logs to show every stage of the deployment process.
+* providing a link to the deployed application.
 
 ## Cleanup Script
 The functionality is to cleanup the resources introduced into the server during deployment.
