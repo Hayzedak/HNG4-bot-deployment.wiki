@@ -21,7 +21,7 @@ To get started in setting up, follow the guide in each sections below
 
 1. [Develop a GitHub bot that interacts with Pull requests](Develop-Github-Bot)
 2. [Automatically comment on pull requests with deployment status](Auto-Comment-Pr)
-3. [Ensure the bot cleans up containers and resources associated with closed pull requests](Cleanup-Resources) 
+3. [Ensure the bot cleans up containers and resources associated with closed pull requests](Cleanup-Resources)
 4. [Bot utilizing Bash Script to deploy applications](Role-of-Bash-Script)
 
 
