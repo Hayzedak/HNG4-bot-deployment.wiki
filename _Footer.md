@@ -1,4 +1,4 @@
-* Connect with our [AUTHORS](AUTHORS)
+
 * HNG GROUP 5
  
 
