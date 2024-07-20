@@ -1,3 +1,8 @@
 ## CONTACT OUR WONDERFUL TEAM THAT WORKED ON THE PROJECT
 
 ## DEPLOYMENT TEAM
+
+
+## DOCUMENTATION TEAM
+1. https://github.com/KeLLs-Link
+2. https://github.com/Prince-Tee
