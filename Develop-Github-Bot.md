@@ -16,14 +16,44 @@ Navigate to your app directory: `cd my-app`
 ```
 npm install probot dotenv @octokit/rest express
 ```
-## Step 3: Creating a Probot App
+To create a GitHub bot that interacts with pull requests, follow these steps:
 
-1. Create a new GitHub App on the GitHub website.
-2. Set the Webhook URL to your app's URL.
-3. Set permissions and subscribe to `pull_request` events.
+### Setup
 
-## Step 4: Configuring Event Handlers
+1. **Create a GitHub App**:
+   - Go to your GitHub account settings.
+   - Navigate to "Developer settings" and then "GitHub Apps."
+   - Create a new GitHub App, providing the necessary permissions (e.g., access to pull requests).
+   - Set the Webhook URL to your app's URL.
+   -Set permissions and subscribe to `pull_request` events.
+
+2. **Configure Your Probot App**:
+   - Use Probot to build a GitHub App. Probot is a framework for building GitHub Apps in Node.js.
+   - Initialize your Probot app with a basic structure:
+     ```javascript
+     import { exec } from "child_process";
+     import path from "path";
+
+     export default (app) => {
+       app.log.info("Yay, the app was loaded!");
+
+       // Handle pull request events
+       app.on(["pull_request.opened", "pull_request.synchronize", "pull_request.reopened"], async (context) => {
+         // Implement logic here
+       });
+
+       // Handle pull request closed event
+       app.on(["pull_request.closed"], async (context) => {
+         // Implement cleanup logic here
+       });
+     };
+     ```
+
+3. **Configuring Event Handlers**
 
 1. Open `index.js` in your app directory.
 2. Add handlers for `pull_request.opened`, `pull_request.synchronize` and pull_request.closed events.
 3. Add code to handle these events.
+
+---
+
