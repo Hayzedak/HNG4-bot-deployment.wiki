@@ -1,16 +1,25 @@
 # Ensure the bot cleans up containers and resources associated with closed pull requests
 
-## Step 1: Adding Cleanup Code
+When a pull request is closed, ensure that the bot cleans up the associated resources:
 
-1. Add cleanup code in `index.js`.
-2. Create a script `cleanup.sh` for cleaning up resources.
+1. **Cleanup Script**:
+   - Use a cleanup script (`cleanUp.sh`) to stop and remove Docker containers, images, and related resources.
+   - Trigger the cleanup script when a pull request is closed:
+     ```javascript
+     exec(`bash ${deployScriptPath} ${branchName} ${prNumber} ${repo} ${serverUser} ${serverIp} ${serverPassword}`, async (error, stdout, stderr) => {
+       let body;
+       if (error) {
+         body = retriveComment('Failed');
+       } else {
+         body = retriveComment('Cleaned Up');
+       }
 
-## Step 2: Executing Cleanup Scripts
+       if (body) {
+         const issueComment = context.issue({ body });
+         await context.octokit.issues.createComment(issueComment);
+       }
+     });
+     ```
 
-1. Use `exec` to run the cleanup script when a pull request is closed.
-2. Pass necessary parameters to the script.
+---
 
-## Step 3: Commenting on Cleanup
-
-1. Add code to comment on pull requests after cleanup.
-2. Use `context.octokit.issues.createComment` to create the comment.
