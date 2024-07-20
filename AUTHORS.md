@@ -11,9 +11,11 @@
 2. https://github.com/oviawe007
 3. https://github.com/sipsdaoracle
 4. https://github.com/dominic-source
+5. https://github.com/Epowei
 
 ## SERVER LOGS TEAM
-1 https://github.com/dominic-source
+1. https://github.com/dominic-source
+2. https://github.com/Mayorhack
 
 ## DOCUMENTATION TEAM
 1. https://github.com/KeLLs-Link
