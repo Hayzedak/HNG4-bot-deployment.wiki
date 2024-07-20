@@ -21,7 +21,7 @@ Your feedback and contributions are essential to the growth and improvement of t
 
 ## Stay Connected
 
-Stay up to date with the latest developments and discussions by following the repository on GitHub. If you have any questions or need further assistance, don’t hesitate to reach out via the issues page or directly through our [contact](mailto:support@mygithubbot.com).
+Stay up to date with the latest developments and discussions by following the repository on GitHub. If you have any questions or need further assistance, don’t hesitate to reach out via the issues page or directly through any of our [AUTHORS](AUTHORS).
 
 ## Acknowledgements
 
