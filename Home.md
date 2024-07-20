@@ -25,6 +25,7 @@ To get started in setting up, follow the guide in each sections below
 2. [Automatically comment on pull requests with deployment status](Auto-Comment-Pr)
 3. [Ensure the bot cleans up containers and resources associated with closed pull requests](Cleanup-Resources)
 4. [Bot utilizing Bash Script to deploy applications](Role-of-Bash-Script)
+5. [Log Application Creation](Log-Application-Creation)
 
 
 ### Looking to get to learn more, check out [Resources](Resources) for more related information.
