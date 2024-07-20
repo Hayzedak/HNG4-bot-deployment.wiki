@@ -6,6 +6,8 @@
 
 ## CONTAINER CLEAN UP TEAM
 
+## BASH SCRIPT TEAM
+
 
 ## DOCUMENTATION TEAM
 1. https://github.com/KeLLs-Link
