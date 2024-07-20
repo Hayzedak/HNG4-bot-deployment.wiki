@@ -1,1 +1,1 @@
-# Bot Utilizing Bash Script to deploy Applications
+# Bot utilizing Bash Script to deploy applications
