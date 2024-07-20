@@ -1,16 +1,35 @@
 # Automatically comment on pull requests with deployment status
 
-## Step 1: Adding Deployment Code
 
-1. Add deployment code in `index.js`.
-2. Use `context.octokit.repos.createDeployment` to create a deployment.
+1. **Deploy Script Integration**:
+   - Use a deployment script (`deploy.sh`) to handle the deployment process. This script should be triggered by the GitHub bot.
+   - Capture deployment status (success or failure) and comment on the pull request:
+     ```javascript
+     exec(`bash ${deployScriptPath} ${repoUrl} ${prNumber} ${serverUser} ${serverIp} ${serverPassword} ${branchName}`, async (error, stdout, stderr) => {
+       let body;
+       if (error) {
+         body = retriveComment('Failed');
+       } else {
+         body = retriveComment('Deployed');
+       }
 
-## Step 2: Creating Deployment Status
+       if (body) {
+         const issueComment = context.issue({ body });
+         await context.octokit.issues.createComment(issueComment);
+       }
+     });
+     ```
 
-1. Use `context.octokit.repos.createDeploymentStatus` to create a deployment status.
-2. Include links to the deployed environment and logs.
+2. **Create a Comment Function**:
+   - Define a function to format the comment based on deployment status:
+     ```javascript
+     const retriveComment = (status) => {
+       return status === "Deployed"
+         ? `<table>...</table>`
+         : `<table>...</table>`;
+     };
+     ```
 
-## Step 3: Commenting on Pull Requests
+---
 
-1. Add code to comment on pull requests with deployment status and links to the environment.
-2. Use `context.octokit.issues.createComment` to create the comment.
+
