@@ -5,8 +5,12 @@ The bot makes use of two different bash script to automate the deployment of app
 
 ## Deployment Script
 The functionality of this script is to:
-* installing Docker and Git if they are not installed.
-* cloning the repository into the server.
-* using a function to create Docker images and container.
-* creating logs to show every stage of the deployment process.
+* SSH into the server
+* Installing Docker and Git if they are not installed.
+* Cloning the repository into the server.
+* Using a function to create Docker images and container.
+* Creating logs to show every stage of the deployment process.
+
+## Cleanup Script
+The functionality is to cleanup the resources introduced into the server during deployment.
  
