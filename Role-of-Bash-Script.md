@@ -8,12 +8,13 @@ The functionality of this script is to:
 * SSH into the server
 ```
 sshpass -p $SERVER_PASSWORD ssh -o StrictHostKeyChecking=no $SERVER_USER@$SERVER_IP << EOF
+
     // include your code to create docker images and containers here
+
 EOF
 ```
 * Install git if it is not installed.
 ```
-# Function to install Git if not already installed
 install_git() {
   if ! command -v git &> /dev/null; then
     echo "Git is not installed. Installing Git..."
@@ -46,7 +47,6 @@ install_docker() {
 ```
 
 * Cloning the repository into the server.
-* Using a function to create Docker images and container.
 * Creating logs to show every stage of the deployment process.
 * providing a link to the deployed application.
 
