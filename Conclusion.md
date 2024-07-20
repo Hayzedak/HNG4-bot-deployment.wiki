@@ -1,6 +1,6 @@
 ### Conclusion
 
-Thank you for taking the time to explore the My GitHub Bot project. We hope this documentation has provided you with the information you need to set up, use, and contribute to the project effectively. Here’s a quick recap of what we’ve covered:
+Thank you for taking the time to explore the interns-bot-4-docker. We hope this documentation has provided you with the information you need to set up, use, and contribute to the project effectively. Here’s a quick recap of what we’ve covered:
 
 ## Summary
 
@@ -13,7 +13,7 @@ Thank you for taking the time to explore the My GitHub Bot project. We hope this
 
 ## Final Thoughts
 
-We designed the My GitHub Bot to streamline your development workflow by providing real-time updates on pull request deployments and ensuring resources are managed efficiently. We believe that this bot will be a valuable tool for any development team looking to automate and improve their CI/CD pipeline.
+We designed the interns-bot-4-docker to streamline your development workflow by providing real-time updates on pull request deployments and ensuring resources are managed efficiently. We believe that this bot will be a valuable tool for any development team looking to automate and improve their CI/CD pipeline.
 
 ## Getting Involved
 
@@ -25,7 +25,7 @@ Stay up to date with the latest developments and discussions by following the re
 
 ## Acknowledgements
 
-We would like to extend our gratitude to all the contributors and users who have supported this project. Your efforts and feedback have been invaluable in making My GitHub Bot what it is today.
+We would like to extend our gratitude to all the contributors and users who have supported this project. Your efforts and feedback have been invaluable in making interns-bot-4-docker what it is today.
 
 ---
 
