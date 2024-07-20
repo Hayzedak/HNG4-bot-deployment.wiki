@@ -13,4 +13,7 @@ The functionality of this script is to:
 
 ## Cleanup Script
 The functionality is to cleanup the resources introduced into the server during deployment.
+
+## Error Handling
+The script includes commands to handle errors that may occur during execution.
  
