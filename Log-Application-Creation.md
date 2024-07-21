@@ -12,7 +12,7 @@ Maintain a log of deployment activities:
 1. **Log File Path**:
    - Define the log file path and use the `log_status()` function to write logs:
      ```bash
-     LOG_FILE="/root/cleanup.log"
+     LOG_FILE="/root/logs/development.log"
 
      log_status() {
        echo "$(date '+%Y-%m-%d %H:%M:%S') - $1" >> $LOG_FILE
