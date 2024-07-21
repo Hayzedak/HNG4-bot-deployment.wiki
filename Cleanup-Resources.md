@@ -12,7 +12,7 @@ When a pull request is closed, ensure that the bot cleans up the associated reso
    - Use a cleanup script (`cleanUp.sh`) to stop and remove Docker containers, images, and related resources.
    - Trigger the cleanup script when a pull request is closed:
      ```javascript
-     exec(`bash ${deployScriptPath} ${branchName} ${prNumber} ${repo} ${serverUser} ${serverIp} ${serverPassword}`, async (error, stdout, stderr) => {
+     exec(`bash ${deployScriptPath} ${branchName} ${prNumber} ${repo} ${serverUser} ${serverIp} ${serverPassword} ${PORT}`, async (error, stdout, stderr) => {
        let body;
        if (error) {
          body = retriveComment('Failed');
