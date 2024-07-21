@@ -1,4 +1,10 @@
-# Ensure the bot cleans up containers and resources associated with closed pull requests
+# Objective
+
+When a pull request is closed, the bot will trigger the cleanup script to:
+1. Stop and remove Docker containers.
+2. Remove Docker images.
+3. Clean up application directories.
+4. Comment on the pull request with the cleanup status.
 
 When a pull request is closed, ensure that the bot cleans up the associated resources:
 
