@@ -3,60 +3,60 @@ When a contributor makes a pull request to a repository, the bot can automatical
 
 ## Setting Up the GitHub Bot
 
-1. *Clone the Repository*:
-   sh
+1. **Clone the Repository**:
+   ```sh
    git clone <repository_url>
    cd <repository_name>
-   
+   ```
 
-2. *Install Dependencies*:
+2. **Install Dependencies**:
    Ensure you have Docker and Docker Compose installed. Then, run:
-   sh
+   ```sh
    docker-compose up -d
-   
+   ```
 
-3. *Environment Variables*:
-   Create a .env file in the root directory and configure the following environment variables:
-   env
+3. **Setting Up Probot**:
+   You will need to set up Probot manually using `npx`. Follow these steps to get the necessary environment parameters:
+
+   ### Steps to Get Probot Environment Parameters Manually
+
+   1. **Install Probot**:
+      Ensure you have Node.js installed. Then, run:
+      ```sh
+      npx create-probot-app my-first-app
+      cd my-first-app
+      ```
+
+   2. **Create a GitHub App**:
+      - Go to [GitHub's Developer Settings](https://github.com/settings/apps) and create a new GitHub App.
+      - Fill in the required details:
+        - **GitHub App name**: Choose a name for your app.
+        - **Homepage URL**: You can use `http://localhost`.
+        - **Callback URL**: Use `http://localhost:3000/probot`.
+        - **Webhook URL**: Use `http://localhost:3000/`.
+        - **Webhook Secret**: Generate a secret and keep it safe.
+      - Set the permissions and events the app needs:
+        - **Permissions**: Set appropriate permissions for your bot (e.g., `Read & Write` for pull requests).
+        - **Subscribe to events**: Select `Pull request` events.
+      - Save the changes and download the private key.
+
+   3. **Configure Environment Variables**:
+      Create a `.env` file in the root directory of your Probot app and add the following variables:
+      ```env
+      APP_ID=<your_app_id>
+      PRIVATE_KEY=<your_private_key_path>
+      WEBHOOK_SECRET=<your_webhook_secret>
+      ```
+
+      Replace `<your_app_id>`, `<your_private_key_path>`, and `<your_webhook_secret>` with the values you obtained from the GitHub App setup.
+
+4. **Create a `.env` File**:
+   In the root directory of the cloned repository, create a `.env` file and configure the following environment variables:
+   ```env
    SERVER_USER=<server_user>
    SERVER_IP=<server_ip>
    SERVER_PASSWORD=<server_password>
-   
+   ```
 
-4. *Run the Bot*:
+5. **Run the Bot**:
    The bot will start automatically with Docker Compose. It will listen for pull request events.
-
-
-
-
-To develop a GitHub bot that interacts with pull requests, follow these steps:
-
-### Setup
-
-1. *Create a GitHub App*:
-   - Go to your GitHub account settings.
-   - Navigate to "Developer settings" and then "GitHub Apps."
-   - Create a new GitHub App, providing the necessary permissions (e.g., access to pull requests).
-
-2. *Configure Your Probot App*:
-   - Use Probot to build a GitHub App. Probot is a framework for building GitHub Apps in Node.js.
-   - Initialize your Probot app with a basic structure:
-     javascript
-     import { exec } from "child_process";
-     import path from "path";
-
-     export default (app) => {
-       app.log.info("Yay, the app was loaded!");
-
-       // Handle pull request events
-       app.on(["pull_request.opened", "pull_request.synchronize", "pull_request.reopened"], async (context) => {
-         // Implement logic here
-       });
-
-       // Handle pull request closed event
-       app.on(["pull_request.closed"], async (context) => {
-         // Implement cleanup logic here
-       });
-     };
-     
-
