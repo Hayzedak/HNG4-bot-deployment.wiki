@@ -8,7 +8,7 @@ This Wiki contains all the information you need to set up, use, and contribute t
 
 ### Overview
 
-The GitHub Bot is designed to interact with Pull Requests, providing real-time deployment status and links to the deployed environment. It also cleans up containers and resources when PRs are closed. This documentation will guide you through the process of developing a GitHub bot that interacts with pull requests, comments on deployment status, and ensures cleanup of containers and resources associated with closed pull requests.
+The GitHub Bot is designed to interact with Pull Requests, providing real-time deployment status and links to the deployed environment. It also cleans up containers and resources when PRs are closed. This documentation will guide you through the process of developing a GitHub bot that interacts with pull requests, comments on deployment status, and ensures cleanup of containers and resources associated with closed pull requests. Our repository includes a GitHub bot that automatically interacts with pull requests to deploy applications and clean up resources. This automation ensures consistent deployments and efficient resource management.
 
 
 ### Features
