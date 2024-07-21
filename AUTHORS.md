@@ -12,6 +12,7 @@
 3. https://github.com/sipsdaoracle
 4. https://github.com/dominic-source
 5. https://github.com/Epowei
+6. https://github.com/mubizzy
 
 ## SERVER LOGS TEAM
 1. https://github.com/dominic-source
