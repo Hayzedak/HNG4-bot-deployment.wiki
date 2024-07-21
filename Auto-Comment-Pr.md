@@ -32,3 +32,11 @@
 
 ---
 
+## Summary
+
+When a pull request is opened, synchronized, or reopened, the bot will trigger the deployment script. The bot will:
+1. Clone or fetch the repository.
+2. Checkout and pull the specified branch.
+3. Build a Docker image and start a container.
+4. Comment on the pull request with the deployment status and preview URL.
+
