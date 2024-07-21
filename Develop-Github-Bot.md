@@ -46,6 +46,8 @@ When a contributor makes a pull request to a repository, the bot can automatical
       APP_ID=<your_app_id>
       PRIVATE_KEY=<your_private_key_path>
       WEBHOOK_SECRET=<your_webhook_secret>
+      GITHUB_ID=<your_github_id>
+      GITHUB_SECRET=<your_github_secret>
       ```
 
       Replace `<your_app_id>`, `<your_private_key_path>`, and `<your_webhook_secret>` with the values you obtained from the GitHub App setup.
