@@ -33,7 +33,7 @@ When a contributor makes a pull request to a repository, the bot can automatical
         - **GitHub App name**: Choose a name for your app.
         - **Homepage URL**: You can use `http://localhost`.
         - **Callback URL**: Use `http://localhost:3000/probot`.
-        - **Webhook URL**: Use `http://localhost:3000/`.
+        - **Webhook URL**: Use `http://localhost:3000/api/github/webhooks`.
         - **Webhook Secret**: Generate a secret and keep it safe.
       - Set the permissions and events the app needs:
         - **Permissions**: Set appropriate permissions for your bot (e.g., `Read & Write` for pull requests).
