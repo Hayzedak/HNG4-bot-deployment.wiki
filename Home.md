@@ -1,7 +1,8 @@
 
-# Welcome to interns-bot-4-docker
+# Welcome to HNG4-bot-deployment
 
-## Welcome to the official documentation for the interns-bot-4-docker. 
+## Welcome to the official documentation for the HNG4-bot-deployment.
+ 
 ### Meet our team of project collaborators [AUTHORS](AUTHORS).
 This Wiki contains all the information you need to set up, use, and contribute to the project.
 
