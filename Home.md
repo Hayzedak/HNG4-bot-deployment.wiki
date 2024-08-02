@@ -1,5 +1,4 @@
 
-<<<<<<< HEAD
 # Welcome to interns-bot-4-docker
 
 ## Welcome to the official documentation for the interns-bot-4-docker. 
