@@ -1,4 +1,5 @@
 
+<<<<<<< HEAD
 # Welcome to interns-bot-4-docker
 
 ## Welcome to the official documentation for the interns-bot-4-docker. 
@@ -43,3 +44,5 @@ To get started in setting up, follow the guide in each sections below
 
 
 
+=======
+>>>>>>> 4d8b7739c41ba140850af8560aa7e7dba0b6e898
