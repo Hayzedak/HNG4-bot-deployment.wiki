@@ -33,16 +33,3 @@ To get started in setting up, follow the guide in each sections below
 ### Looking to get to learn more, check out [Resources](Resources) for more related information.
 
  
-
-
-
-
-
-
-
-
-
-
-
-=======
->>>>>>> 4d8b7739c41ba140850af8560aa7e7dba0b6e898
